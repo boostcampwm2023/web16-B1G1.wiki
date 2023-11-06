@@ -14,6 +14,7 @@
   - [🐙 Three.js로 자전과 공전을 구현해보자 (가은)](https://velog.io/@greencloud/JS%EB%A1%9C-%EC%9E%90%EC%A0%84%EA%B3%BC-%EA%B3%B5%EC%A0%84%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8B%A4%EA%B3%A0)
   
 ## [회의록]()
+  - [11월 6일 월요일 회의록](https://github.com/boostcampwm2023/web16-B1G1/wiki/11%EC%9B%94-6%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## [스크럼 기록]()
 
