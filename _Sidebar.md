@@ -21,4 +21,4 @@
   - [11/07(화) - 전체](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## [스크럼 기록]()
-  - [11/07(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/11%EC%9B%94-7%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [11/07(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
