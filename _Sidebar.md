@@ -18,4 +18,4 @@
   - [11월 6일 월요일 회의록](https://github.com/boostcampwm2023/web16-B1G1/wiki/11%EC%9B%94-6%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## [스크럼 기록]()
-
+  - [11월 7일 화요일 데일리 스크럼](https://github.com/boostcampwm2023/web16-B1G1/wiki/11%EC%9B%94-7%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
