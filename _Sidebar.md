@@ -9,7 +9,7 @@
   - [🖋️ 코딩 컨벤션](https://github.com/boostcampwm2023/web16-byuljang/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## [개발 기록]()
-  - [🚀 1107(화) 개발 기록 - BE 개발 환경 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-BE-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
+  - [🚀 1107(화) - BE 개발 환경 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-BE-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
 
 
 ## [학습 기록]()
