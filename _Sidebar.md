@@ -13,14 +13,14 @@
 
 
 ## [학습 기록]()
-  - [🐚 Three.js와의 설레는 첫만남 (가은)](https://velog.io/@greencloud/Three.js%EC%99%80%EC%9D%98-%EC%84%A4%EB%A0%88%EB%8A%94-%EC%B2%AB%EB%A7%8C%EB%82%A8-)
-  - [🐙 Three.js로 자전과 공전을 구현해보자 (가은)](https://velog.io/@greencloud/JS%EB%A1%9C-%EC%9E%90%EC%A0%84%EA%B3%BC-%EA%B3%B5%EC%A0%84%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8B%A4%EA%B3%A0)
-  - [🦁 NestJS 강의 정리본 (준섭)](https://abyssinian-cherry-9fc.notion.site/Nest-js-ae19797d00644043a590b86e484a630f?pvs=4)
-  - [🐧 R3F Material 간단 정리 (동민)](https://electric-period-6ff.notion.site/Material-2f0279fc0d104b4e852250d190908b8b?pvs=4)
-  - [👾 GitHub Actions을 이용한 자동 배포 (재하)](https://velog.io/@qkrwogk/GitHub-Actions%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC)
+  - [🐚 [가은] Three.js와의 설레는 첫만남](https://velog.io/@greencloud/Three.js%EC%99%80%EC%9D%98-%EC%84%A4%EB%A0%88%EB%8A%94-%EC%B2%AB%EB%A7%8C%EB%82%A8-)
+  - [🐙 [가은] Three.js로 자전과 공전을 구현해보자](https://velog.io/@greencloud/JS%EB%A1%9C-%EC%9E%90%EC%A0%84%EA%B3%BC-%EA%B3%B5%EC%A0%84%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8B%A4%EA%B3%A0)
+  - [🦁 [준섭] NestJS 강의 정리본](https://abyssinian-cherry-9fc.notion.site/Nest-js-ae19797d00644043a590b86e484a630f?pvs=4)
+  - [🐧 [동민] R3F Material 간단 정리](https://electric-period-6ff.notion.site/Material-2f0279fc0d104b4e852250d190908b8b?pvs=4)
+  - [👾 [재하] GitHub Actions을 이용한 자동 배포](https://velog.io/@qkrwogk/GitHub-Actions%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC)
 ## [회의록]()
-  - [11/06(월) - 전체](https://github.com/boostcampwm2023/web16-B1G1/wiki/1106(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [11/07(화) - 전체](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [[전체] 11/06(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1106(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [[전체] 11/07(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## [스크럼 기록]()
   - [11/07(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
