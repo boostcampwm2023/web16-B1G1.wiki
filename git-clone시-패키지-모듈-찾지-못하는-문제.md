@@ -36,9 +36,9 @@ Cannot find module 'react' or its corresponding type declarations.ts(2307)
 
 따라서 일반적인 프로젝트 구조와 동일하게 만들기 위해 모노레포인 프로젝트 루트가 아닌 **FE, BE 폴더 내부**에서 VSCode를 다시 실행해보았더니 잘 동작했다!
 
-<img width="502" alt="스크린샷 2023-11-08 오후 4 54 22" src="https://github.com/boostcampwm2023/web16-B1G1/assets/35567292/f4f9b6ae-899f-4570-b9b0-0e6ba5d7aa3b">
+<img width="402" alt="스크린샷 2023-11-08 오후 4 54 22" src="https://github.com/boostcampwm2023/web16-B1G1/assets/35567292/f4f9b6ae-899f-4570-b9b0-0e6ba5d7aa3b">
 
-<img width="521" alt="스크린샷 2023-11-08 오후 4 54 45" src="https://github.com/boostcampwm2023/web16-B1G1/assets/35567292/bf3f7c8f-477d-4ddb-bd12-5a5d070c9fd7">
+<img width="421" alt="스크린샷 2023-11-08 오후 4 54 45" src="https://github.com/boostcampwm2023/web16-B1G1/assets/35567292/bf3f7c8f-477d-4ddb-bd12-5a5d070c9fd7">
 
 왼쪽이 루트폴더에서 `cmd` + `shift` + `p` 후 `TypeScript: Select TypeScript Version...` 선택 했을때 보이는 선택지, 오른쪽이 FE폴더에서 선택했을 때 보이는 선택지이다. 루트폴더에서는 워크스페이스의 타입스크립트 버전을 특정하지 못하는 모습이다.
 
