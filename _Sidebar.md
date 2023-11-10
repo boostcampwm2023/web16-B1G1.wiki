@@ -19,6 +19,7 @@
   - [🦁 [준섭] NestJS 강의 정리본](https://abyssinian-cherry-9fc.notion.site/Nest-js-ae19797d00644043a590b86e484a630f?pvs=4)
   - [🐧 [동민] R3F Material 간단 정리](https://electric-period-6ff.notion.site/Material-2f0279fc0d104b4e852250d190908b8b?pvs=4)
   - [👾 [재하] GitHub Actions을 이용한 자동 배포](https://velog.io/@qkrwogk/GitHub-Actions%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC)
+
 ## [회의록]()
   - [[전체] 11/06(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1106(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[전체] 11/07(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -28,3 +29,6 @@
   - [11/07(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [11/08(수)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1108(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [11/09(목)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+## [팀 회고]()
+  - [1주차 : 11/10(금)]()
