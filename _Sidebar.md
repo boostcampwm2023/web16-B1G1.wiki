@@ -31,4 +31,4 @@
   - [11/09(목)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## [팀 회고]()
-  - [1주차 : 11/10(금)]()
+  - [11/10(금) (1주차)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EA%B8%88)-%ED%8C%80-%ED%9A%8C%EA%B3%A0-(1%EC%A3%BC%EC%B0%A8))
