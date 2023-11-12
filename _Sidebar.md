@@ -21,6 +21,7 @@
   - [👾 [재하] GitHub Actions을 이용한 자동 배포](https://velog.io/@qkrwogk/GitHub-Actions%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC)
   - [⚽️ [준섭] 테스트 코드 작성 이유](https://www.notion.so/b091dfc8229e4943af4acef50a7a5b75?pvs=4)
   - [⚽️ [준섭] TypeScript의 type? interface?](https://www.notion.so/TypeScript-type-vs-interface-f30eecdd7f784724a22b3b0d4a1f0bfb?pvs=4)
+  - [🍁 [가은] 우리 팀이 Zustand를 쓰는 이유](https://velog.io/@greencloud/%EC%9A%B0%EB%A6%AC-%ED%8C%80%EC%9D%B4-Zustand%EB%A5%BC-%EC%93%B0%EB%8A%94-%EC%9D%B4%EC%9C%A0)
 
 ## [회의록]()
   - [[전체] 11/06(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1106(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
