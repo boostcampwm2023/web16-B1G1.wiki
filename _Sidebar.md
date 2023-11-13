@@ -30,7 +30,7 @@
   
 
 ## [[가은] 개발 기록]()
-  - [2주차(월)]()
+  - [2주차(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EA%B0%80%EC%9D%80%5D-1113(%EC%9B%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 
 ## [[동민] 개발 기록]()
 
