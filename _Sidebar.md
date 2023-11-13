@@ -24,9 +24,9 @@
   - [🐧 [동민] Vite, 왜 쓰는거지?](https://velog.io/@minboykim/Vite-%EC%99%9C-%EC%93%B0%EB%8A%94%EA%B1%B0%EC%A7%80)
 
 ## [[공통] 개발 기록]()
-  - [🚀 [BE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
-  - [🚀 [FE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BFE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
-  - [🚀 [공통] 11/07(화) - git clone 시 패키지 모듈 찾지 못하는 문제](https://github.com/boostcampwm2023/web16-B1G1/wiki/git-clone%EC%8B%9C-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%AA%A8%EB%93%88-%EC%B0%BE%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+  - [[BE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
+  - [[FE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BFE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
+  - [[공통] 11/07(화) - git clone 시 패키지 모듈 찾지 못하는 문제](https://github.com/boostcampwm2023/web16-B1G1/wiki/git-clone%EC%8B%9C-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%AA%A8%EB%93%88-%EC%B0%BE%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
   
 
 ## [[가은] 개발 기록]()
