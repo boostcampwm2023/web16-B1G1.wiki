@@ -24,13 +24,13 @@
   - [🐧 [동민] Vite, 왜 쓰는거지?](https://velog.io/@minboykim/Vite-%EC%99%9C-%EC%93%B0%EB%8A%94%EA%B1%B0%EC%A7%80)
 
 ## [[공통] 개발 기록]()
-  - [[BE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
-  - [[FE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BFE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
-  - [[공통] 11/07(화) - git clone 시 패키지 모듈 찾지 못하는 문제](https://github.com/boostcampwm2023/web16-B1G1/wiki/git-clone%EC%8B%9C-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%AA%A8%EB%93%88-%EC%B0%BE%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+  - [[BE] 1주차(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
+  - [[FE] 1주차(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BFE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
+  - [[공통] 1주차(화) - git clone 시 패키지 모듈 찾지 못하는 문제](https://github.com/boostcampwm2023/web16-B1G1/wiki/git-clone%EC%8B%9C-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%AA%A8%EB%93%88-%EC%B0%BE%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
   
 
 ## [[가은] 개발 기록]()
-  - [11/13(월)]()
+  - [2주차(월)]()
 
 ## [[동민] 개발 기록]()
 
@@ -46,10 +46,10 @@
   - [[전체] 11/09(목)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## [스크럼 기록]()
-  - [11/07(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-  - [11/08(수)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1108(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-  - [11/09(목)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-  - [11/13(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1113(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [1주차(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [1주차(수)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1108(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [1주차(목)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [2주차(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1113(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## [팀 회고]()
   - [1주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EA%B8%88)-%ED%8C%80-%ED%9A%8C%EA%B3%A0-(1%EC%A3%BC%EC%B0%A8))
