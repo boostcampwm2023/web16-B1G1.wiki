@@ -8,12 +8,6 @@
   - [🤝 그라운드 룰](https://github.com/boostcampwm2023/web16-byuljang/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EC%97%AD%ED%95%A0)
   - [🖋️ 컨벤션](https://github.com/boostcampwm2023/web16-byuljang/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## [개발 기록]()
-  - [🚀 [BE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
-  - [🚀 [FE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BFE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
-  - [🚀 [공통] 11/07(화) - git clone 시 패키지 모듈 찾지 못하는 문제](https://github.com/boostcampwm2023/web16-B1G1/wiki/git-clone%EC%8B%9C-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%AA%A8%EB%93%88-%EC%B0%BE%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
-  - [🚀 [가은] 11/13(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EA%B0%80%EC%9D%80%5D-1113(%EC%9B%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
-
 ## [학습 기록]()
   - [🐚 [가은] Three.js와의 설레는 첫만남](https://velog.io/@greencloud/Three.js%EC%99%80%EC%9D%98-%EC%84%A4%EB%A0%88%EB%8A%94-%EC%B2%AB%EB%A7%8C%EB%82%A8-)
   - [🐙 [가은] Three.js로 자전과 공전을 구현해보자](https://velog.io/@greencloud/JS%EB%A1%9C-%EC%9E%90%EC%A0%84%EA%B3%BC-%EA%B3%B5%EC%A0%84%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8B%A4%EA%B3%A0)
@@ -28,6 +22,23 @@
   - [🔮 [백범] Emotion 선택시 고려사항](https://velog.io/@200tiger/Emotion-%EC%84%A0%ED%83%9D%EC%8B%9C-%EA%B3%A0%EB%A0%A4%EC%82%AC%ED%95%AD)
   - [🐧 [동민] Yarn berry로 모노레포 구성하기](https://velog.io/@minboykim/Yarn-berry%EB%A1%9C-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
   - [🐧 [동민] Vite, 왜 쓰는거지?](https://velog.io/@minboykim/Vite-%EC%99%9C-%EC%93%B0%EB%8A%94%EA%B1%B0%EC%A7%80)
+
+## [[공통] 개발 기록]()
+  - [🚀 [BE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
+  - [🚀 [FE] 11/07(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BFE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
+  - [🚀 [공통] 11/07(화) - git clone 시 패키지 모듈 찾지 못하는 문제](https://github.com/boostcampwm2023/web16-B1G1/wiki/git-clone%EC%8B%9C-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%AA%A8%EB%93%88-%EC%B0%BE%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+  
+
+## [[가은] 개발 기록]()
+  - [11/13(월)]()
+
+## [[동민] 개발 기록]()
+
+## [[재하] 개발 기록]()
+
+## [[준섭] 개발 기록]()
+
+## [[백범] 개발 기록]()
 
 ## [회의록]()
   - [[전체] 11/06(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1106(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
