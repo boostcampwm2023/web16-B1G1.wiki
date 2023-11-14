@@ -36,6 +36,7 @@
 ## [[동민] 개발 기록]()
 
 ## [[재하] 개발 기록]()
+  - [2주차(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1114(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 
 ## [[준섭] 개발 기록]()
 
