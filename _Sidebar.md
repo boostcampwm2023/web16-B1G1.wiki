@@ -23,6 +23,7 @@
   - [🐧 [동민] Yarn berry로 모노레포 구성하기](https://velog.io/@minboykim/Yarn-berry%EB%A1%9C-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
   - [🐧 [동민] Vite, 왜 쓰는거지?](https://velog.io/@minboykim/Vite-%EC%99%9C-%EC%93%B0%EB%8A%94%EA%B1%B0%EC%A7%80)
   - [⚽️ [준섭] 동시성 제어](https://velog.io/@songjseop/cocurrency-control)
+  - [👾 [재하] NestJS에 Swagger 적용하기](https://velog.io/@qkrwogk/NestJS%EC%97%90-Swagger-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0-API-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%AA%85%EC%84%B8-%EC%9E%90%EB%8F%99%EC%83%9D%EC%84%B1)
 
 ## [[공통] 개발 기록]()
   - [[BE] 1주차(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
