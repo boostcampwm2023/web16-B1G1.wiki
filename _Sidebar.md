@@ -13,6 +13,7 @@
   - [🐙 [가은] Three.js로 자전과 공전을 구현해보자](https://velog.io/@greencloud/JS%EB%A1%9C-%EC%9E%90%EC%A0%84%EA%B3%BC-%EA%B3%B5%EC%A0%84%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8B%A4%EA%B3%A0)
   - [⚽️ [준섭] NestJS 강의 정리본](https://abyssinian-cherry-9fc.notion.site/Nest-js-ae19797d00644043a590b86e484a630f?pvs=4)
   - [🐧 [동민] R3F Material 간단 정리](https://electric-period-6ff.notion.site/Material-2f0279fc0d104b4e852250d190908b8b?pvs=4)
+  - [👾 [재하] 만들면서 배우는 NestJS 기초](https://velog.io/@qkrwogk/%EB%A7%8C%EB%93%A4%EB%A9%B4%EC%84%9C-%EB%B0%B0%EC%9A%B0%EB%8A%94-NestJS-%EA%B8%B0%EC%B4%88)
   - [👾 [재하] GitHub Actions을 이용한 자동 배포](https://velog.io/@qkrwogk/GitHub-Actions%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC)
   - [⚽️ [준섭] 테스트 코드 작성 이유](https://www.notion.so/b091dfc8229e4943af4acef50a7a5b75?pvs=4)
   - [⚽️ [준섭] TypeScript의 type? interface?](https://www.notion.so/TypeScript-type-vs-interface-f30eecdd7f784724a22b3b0d4a1f0bfb?pvs=4)
