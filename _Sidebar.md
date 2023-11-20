@@ -61,7 +61,8 @@
   - [[전체] 11/07(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[전체] 11/09(목)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[전체] 11/11(토)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1111(%EA%B8%88)-%EC%A0%84%EC%B2%B4-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
+  - [[전체] 11/13(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1113-%EC%A0%84%EC%B2%B4-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  
 ## [스크럼 기록]()
   - [1주차(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [1주차(수)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1108(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
