@@ -233,6 +233,8 @@ Unauthorized 에러가 발생한다.
 또한 accessToken이 현재 시간 기준으로 재발급 되었다!
         
 #### Redis에 저장된 토큰 정보와 일치하지 않은 경우
+
+로그인을 한 후 Redis의 해당 정보를 삭제하고 확인해보았다.
         
 ![image](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/bd02842c-5f68-4eb4-8f1b-e9ebbce8da67)
 
