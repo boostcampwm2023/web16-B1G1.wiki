@@ -56,6 +56,7 @@
   - [2주차(목) - Board, Auth 테스트 코드 작성 및 API 완성](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1116(%EB%AA%A9)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
   - [3주차(월) - Redis 연결 후 RedisRepository 작성](https://velog.io/@songjseop/nestjs-redis)
   - [3주차(화) - SignUpUserDto에 ClassValidator 적용](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1121(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%E2%80%90-SignUpDto%EC%97%90-ClassValidator-%EC%A0%81%EC%9A%A9)
+  - [3주차(화) - SignIn시 RefreshToken 발급 및 Redis에 저장](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1121(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%E2%80%90-%08SignIn%EC%8B%9C-RefreshToken-%EB%B0%9C%EA%B8%89-%EB%B0%8F-Redis%EC%97%90-%EC%A0%80%EC%9E%A5)
 
 ## [[백범] 개발 기록]()
 
