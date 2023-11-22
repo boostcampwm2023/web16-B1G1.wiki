@@ -3,7 +3,7 @@
 1. 브라우저 쿠키의 토큰을 검사하여 로그인 한 사용자인지 확인 → 아니라면 Unauthorized 에러
 2. 로그인 한 사용자라면 Redis에서 해당 로그인 정보를 삭제하고 브라우저 쿠키 삭제
 
-이 중 1번 단계 브라우저 쿠키 토큰을 검사하는 것은 미리 만들어 놓은 CookieAuthGuard를 이용해 진행
+이 중 1번 단계 브라우저 쿠키 토큰을 검사하는 것은 미리 만들어 놓은 CookieAuthGuard를 이용해 진행 ([참고](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1121(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%E2%80%90-%EC%BB%A4%EC%8A%A4%ED%85%80-AuthGuard-%EC%9E%91%EC%84%B1))
 
 # RedisRepository에 del 메소드 추가
 
