@@ -95,6 +95,7 @@
 ## [개인 회고]()
   - [1주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
   - [2주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
+  - [3주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
 
 ## [멘토링 일지]()
   - [[BE] 1114(화) week2 멘토링 일지](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1114(%ED%99%94)-week2-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
