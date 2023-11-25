@@ -62,6 +62,7 @@
   - [3주차(화) - 커스텀 AuthGuard 작성](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1121(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%E2%80%90-%EC%BB%A4%EC%8A%A4%ED%85%80-AuthGuard-%EC%9E%91%EC%84%B1)
   - [3주차(수) - SignOut시 토큰 제거](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1122(%EC%88%98)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%E2%80%90-SignOut%EC%8B%9C-%ED%86%A0%ED%81%B0-%EC%A0%9C%EA%B1%B0)
   - [3주차(수) - 깃헙 로그인 구현](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1122(%EC%88%98)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%E2%80%90-%EA%B9%83%ED%97%99-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84)
+  - [3주차(토) - OAuth 코드 통합 및 재사용](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1125(%ED%86%A0)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-OAuth-%EC%BD%94%EB%93%9C-%ED%86%B5%ED%95%A9-%EB%B0%8F-%EC%9E%AC%EC%82%AC%EC%9A%A9)
 
 ## [[백범] 개발 기록]()
 
