@@ -1,4 +1,4 @@
-[학습 기록](https://velog.io/@songjseop/mysql-search) 참고
+[학습 기록](https://velog.io/@songjseop/mysql-search) 참고  
 [typeorm](https://typeorm.io/changelog#020) 참고
 
 # NestJS + TypeORM에서 전문검색 구현
