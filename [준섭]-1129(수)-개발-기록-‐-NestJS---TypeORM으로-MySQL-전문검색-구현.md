@@ -9,7 +9,8 @@
 ALTER TABLE user ADD FULLTEXT INDEX idx_fulltext_nickname (nickname);
 ```
 
-![image](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/e6542799-4e7d-40be-9fb3-f93b53bf2dae)
+<img width="544" alt="1" src="https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/493122e6-d9f6-43e0-9290-4c5e9e5a79cc">
+
 
 생성된 인덱스 확인
 
@@ -17,7 +18,8 @@ ALTER TABLE user ADD FULLTEXT INDEX idx_fulltext_nickname (nickname);
 SHOW INDEX FROM user;
 ```
 
-![image](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/09da286f-b918-4866-8721-a68cd3208648)
+<img width="553" alt="2" src="https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/16313f6a-4e59-4e92-ab33-cd5d1e45174a">
+
 
 FULLTEXT로 인덱스가 설정된 모습
 
@@ -71,7 +73,7 @@ searchUser(@Query('nickname') nickname: string) {
 
 그 전에 미리 테스트용 유저들을 조금 추가해주었다.
 
-![image](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/4b0c932e-d1e6-40e9-b799-72db25b2b53e)
+![3](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/f2a75992-ccbd-4734-a66e-211f4075bccd)
 
 이렇게 “테스트”라는 단어 관련 닉네임을 가진 예시 유저 정보를 저장해주었다.
 
@@ -81,7 +83,7 @@ searchUser(@Query('nickname') nickname: string) {
 localhost:3000/auth/search?nickname=테스트
 ```
 
-![image](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/269cc921-1726-4654-be5e-b60f28c59732)
+![4](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/0fc1bd68-f120-4006-89a0-57e84930dd62)
 
 ㅎㅎ 왜 안뜨지?
 
@@ -91,7 +93,7 @@ localhost:3000/auth/search?nickname=테스트
 localhost:3000/auth/search?nickname=testtest
 ```
 
-![image](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/ca0628cf-4181-40d5-ab6a-f9901da738c6)
+![5](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/1298f99a-4256-4a56-8247-f8b62fbae389)
 
 그러니 결과가 나왔다.
 
@@ -124,7 +126,7 @@ async searchUser(nickname: string): Promise<User[]> {
 localhost:3000/auth/search?nickname=테스트
 ```
 
-![image](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/5538d6d0-5daa-497b-8f85-e19ddc4b2031)
+![6](https://github.com/boostcampwm2023/web16-B1G1/assets/101378867/7d9a97e8-5667-4332-82ac-259008f4cbca)
 
 # 서버 실행시 인덱스 부여
 
