@@ -263,6 +263,6 @@ export class TransactionInterceptor implements NestInterceptor {
 # RxJS
 를 더 파보고 싶다면
 
-[[RxJS](https://rxjs.dev/api)](https://rxjs.dev/api)
+[RxJS](https://rxjs.dev/api)
 
 사실 tap과 map만 알아도 많은 일을 할 수 있음
