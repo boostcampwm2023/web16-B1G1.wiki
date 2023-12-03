@@ -39,7 +39,7 @@
             - 피크 칠 때 동접자 수가 ~명일 때, 병목이 어디서 발생하냐 등
         - DB를 오토스케일링되는 클라우드서비스로 이용하셨는데 오토스케일링에서 최소 스케일을 몇으로 잡을지? 를 결정하는 문제 → 업스케일링 하는데도 시간이 들기 때문에 미리 최소치를 정해놓는 것
     - Worker 모듈 → 아직 사용한 케이스를 보지 못하심
-    - production환경에서는 cors origin에 [[localhost](http://localhost/)](http://localhost) 뺌, sameSite는
+    - production환경에서는 cors origin에 localhost 뺌, sameSite는
     - AI CLOVA API.. → 써보면 막 엄청난 것은 없지만 경험해보는것도 나쁘진 않음
     - 1주정도 남은 시점에서 딱 떠오르는 새로 구현할만한 기능이 없다 → 리팩토링 vs 테스트코드 vs 새로운 기능
         - 테스트코드 ㄱㅊ 커버리지를 올린다거나..
