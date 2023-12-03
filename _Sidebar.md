@@ -115,4 +115,4 @@
 
 ## [멘토링 일지]()
   - [[BE] 1114(화) week2 멘토링 일지](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1114(%ED%99%94)-week2-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
-  - []()
+  - [[BE] 1130(목) week4 멘토링 일지](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1130(%EB%AA%A9)-week4-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
