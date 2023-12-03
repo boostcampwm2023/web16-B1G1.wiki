@@ -55,5 +55,5 @@
         - 멀티 스테이지 빌드
         - build 후 prod 버전에서 필요없는 거 빼기
             - dist, node_modules(의존성), .env 정도만 들어가게
-        - tsconfig.ts에서 “`strictNullChecks`"옵션을 true로 놓고 검토 → null이 발생할 수 있는 곳 검사
-            - findOne 같은 것도 원래는 Entity 타입만 써도됐었는데 저 옵션 true로 하면 null | Entity 이런식으로 해야해서. 컴파일단에서 에러잡기 더 수월해짐
+    - tsconfig.ts에서 “`strictNullChecks`"옵션을 true로 놓고 검토 → null이 발생할 수 있는 곳 검사
+        - findOne 같은 것도 원래는 Entity 타입만 써도됐었는데 저 옵션 true로 하면 null | Entity 이런식으로 해야해서. 컴파일단에서 에러잡기 더 수월해짐
