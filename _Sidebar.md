@@ -133,5 +133,5 @@
   - [1주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
   - [2주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
   - [3주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
-  - [4주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1130(%EB%AA%A9)-week4-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+  - [4주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/4%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
   - [5주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/1207(%EB%AA%A9)-week5-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
