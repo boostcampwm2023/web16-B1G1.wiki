@@ -98,7 +98,7 @@
   - [[BE] 11/19(일)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1119(%EC%9D%BC)-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[BE] 11/20(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1120-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[BE] 11/27(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1127-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [[FE] 12/04(월)]()
+  - [[FE] 12/04(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1204-FE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[BE] 12/04(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1204(%EC%9B%94)-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[FE] 12/09(금)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1208-FE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[FE] 12/11(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1211-FE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
