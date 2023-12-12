@@ -4,11 +4,11 @@
   - [⚒️ 기술스택 소개](https://github.com/boostcampwm2023/web16-B1G1/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EC%86%8C%EA%B0%9C)
   
 
-## [규칙](https://github.com/boostcampwm2023/web16-byuljang/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+## 규칙
   - [🤝 그라운드 룰](https://github.com/boostcampwm2023/web16-byuljang/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EC%97%AD%ED%95%A0)
   - [🖋️ 컨벤션](https://github.com/boostcampwm2023/web16-byuljang/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## [학습 기록]()
+## 학습 기록
   - [🐙 [가은] Three.js와의 설레는 첫만남](https://velog.io/@greencloud/Three.js%EC%99%80%EC%9D%98-%EC%84%A4%EB%A0%88%EB%8A%94-%EC%B2%AB%EB%A7%8C%EB%82%A8-)
   - [🐙 [가은] JS로 자전과 공전을 구현할 수 있다고?](https://velog.io/@greencloud/JS%EB%A1%9C-%EC%9E%90%EC%A0%84%EA%B3%BC-%EA%B3%B5%EC%A0%84%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8B%A4%EA%B3%A0)
   - [⚽️ [준섭] NestJS 강의 정리본](https://abyssinian-cherry-9fc.notion.site/Nest-js-ae19797d00644043a590b86e484a630f?pvs=4)
@@ -36,20 +36,16 @@
 
 
 
-## [[공통] 개발 기록]()
+## [공통] 개발 기록
   - [[BE] 1주차(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BBE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
   - [[FE] 1주차(화) - 프로젝트 세팅](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5BFE%5D-1107(%ED%99%94)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
   - [[공통] 1주차(화) - git clone 시 패키지 모듈 찾지 못하는 문제](https://github.com/boostcampwm2023/web16-B1G1/wiki/git-clone%EC%8B%9C-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%AA%A8%EB%93%88-%EC%B0%BE%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
   
 
-## [[가은] 개발 기록]()
+## [가은] 개발 기록
   - [2주차(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EA%B0%80%EC%9D%80%5D-1113(%EC%9B%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 
-## [[동민] 개발 기록]()
-
-## [[재하] 개발 기록]()
-
-## [[재하] 개발 기록]()
+## [재하] 개발 기록
   - [2주차(화) - git, monorepo, yarn berry, TDD](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1114(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
   - [2주차(수) - TDD, e2e 테스트](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1115(%EC%88%98)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
   - [2주차(목) - git merge, TDD](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1116(%EB%AA%A9)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
@@ -68,7 +64,7 @@
   - [5주차(토) - 유닛 테스트(+ mocking), e2e 테스트(+ 파일 첨부)](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1209(%ED%86%A0)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
   - [6주차(화) - ERD](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1212(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 
-## [[준섭] 개발 기록]()
+## [준섭] 개발 기록
   - [2주차(화) - auth, board 모듈 생성 및 테스트 코드 환경 설정](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1114(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
   - [2주차(목) - Board, Auth 테스트 코드 작성 및 API 완성](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1116(%EB%AA%A9)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
   - [3주차(월) - Redis 연결 후 RedisRepository 작성](https://velog.io/@songjseop/nestjs-redis)
@@ -81,9 +77,7 @@
   - [4주차(수) - NestJS + TypeORM으로 MySQL 전문검색 구현](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1129(%EC%88%98)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-NestJS---TypeORM%EC%9C%BC%EB%A1%9C-MySQL-%EC%A0%84%EB%AC%B8%EA%B2%80%EC%83%89-%EA%B5%AC%ED%98%84)
   - [4주차(목) - NestJS Interceptor와 로거](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%A4%80%EC%84%AD%5D-1130(%EB%AA%A9)-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-%E2%80%90-NestJS-Interceptor%EC%99%80-%EB%A1%9C%EA%B1%B0)
 
-## [[백범] 개발 기록]()
-
-## [회의록]()
+## 회의록
   - [[전체] 11/06(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1106(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[전체] 11/07(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[전체] 11/09(목)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -96,8 +90,8 @@
   - [[BE] 11/27(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1127-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[BE] 12/04(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1204(%EC%9B%94)-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[FE] 12/08(금)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1208-FE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
- 
-## [스크럼 기록]()
+
+## 스크럼 기록
   - [1주차(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1107(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [1주차(수)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1108(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [1주차(목)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -121,14 +115,14 @@
   - [6주차(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1212(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 
-## [팀 회고]()
+## 팀 회고
   - [1주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/1109(%EA%B8%88)-%ED%8C%80-%ED%9A%8C%EA%B3%A0-(1%EC%A3%BC%EC%B0%A8))
   - [2주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/1117(%EA%B8%88)-%ED%8C%80-%ED%9A%8C%EA%B3%A0-(2%EC%A3%BC%EC%B0%A8))
   - [3주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
   - [4주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/1201-(%EA%B8%88)-%ED%8C%80%ED%9A%8C%EA%B3%A0-(4%EC%A3%BC%EC%B0%A8))
   - [5주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/1208(%EA%B8%88)-%ED%8C%80-%ED%9A%8C%EA%B3%A0-(5%EC%A3%BC%EC%B0%A8))
 
-## [개인 회고]()
+## 개인 회고
   - [1주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
   - [2주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
   - [3주차](https://github.com/boostcampwm2023/web16-B1G1/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
