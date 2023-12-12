@@ -65,6 +65,7 @@
   - [4주차(일) - docker 이미지 최적화](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1203(%EC%9D%BC)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
   - [5주차(화) - 어드민 페이지(전체 글, 시스템 정보)](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1205(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
   - [5주차(목) - 감정분석 API, e2e 테스트](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1207(%EB%AA%A9)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
+  - [5주차(토) - 유닛 테스트(+ mocking), e2e 테스트(+ 파일 첨부)](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1209(%ED%86%A0)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
   - [6주차(화) - ERD](https://github.com/boostcampwm2023/web16-B1G1/wiki/%5B%EC%9E%AC%ED%95%98%5D-1212(%ED%99%94)-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 
 ## [[준섭] 개발 기록]()
