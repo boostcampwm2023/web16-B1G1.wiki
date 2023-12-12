@@ -98,8 +98,10 @@
   - [[BE] 11/19(일)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1119(%EC%9D%BC)-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[BE] 11/20(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1120-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[BE] 11/27(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1127-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [[FE] 12/04(월)]()
   - [[BE] 12/04(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1204(%EC%9B%94)-BE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [[FE] 12/08(금)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1208-FE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [[FE] 12/09(금)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1208-FE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [[FE] 12/11(월)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1211-FE-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [[전체] 12/12(화)](https://github.com/boostcampwm2023/web16-B1G1/wiki/1212-%EC%A0%84%EC%B2%B4-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 스크럼 기록
