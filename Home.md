@@ -164,3 +164,7 @@ yarn workspace client dev
 yarn workspace server start:dev
 ```
 
+<br />
+
+### 위키가 마음에 드셨다면 스타 한 번씩 눌러주세용 👻 
+
